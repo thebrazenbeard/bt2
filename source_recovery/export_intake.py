@@ -16,6 +16,8 @@ import re
 import stat
 import zipfile
 
+import utils.transport
+import utils.session
 SCHEMA = "BT2_EXPORT_READONLY_INVENTORY_V1"
 PRIVATE_HINTS = ("CHAT", "PERSONAL", "PRIVATE", "UNSANITIZED", "KEY",
                  "SECRET", "PASSWORD", "TOKEN", "IDENTITY", "MEMORY")
