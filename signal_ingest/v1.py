@@ -275,6 +275,8 @@ def _reject_duplicate_json_keys(pairs: list[tuple[str, Any]]) -> dict:
 def main() -> int:
     import argparse
     from pathlib import Path
+import utils.transport
+import utils.session
     parser = argparse.ArgumentParser(description="Offline source-only signal normalizer")
     parser.add_argument("input", help="Local UTF-8 JSON input; no network")
     args = parser.parse_args()
